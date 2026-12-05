@@ -1,0 +1,426 @@
+.login-page {
+  min-height: 100vh;
+
+  display: flex;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background: #f5f6fb;
+}
+
+
+/* =========================
+   LEFT LOGIN FORM
+   ========================= */
+
+.login-form-side {
+  width: 52%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 460px;
+
+  background: white;
+
+  padding: 45px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.login-card h2 {
+  margin: 0;
+
+  text-align: center;
+
+  font-size: 32px;
+
+  color: #252525;
+}
+
+.login-subtitle {
+  text-align: center;
+
+  color: #777;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+
+  margin: 10px 0 30px;
+}
+
+
+/* FORM */
+
+.login-card form {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.login-card label {
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #333;
+
+  margin-bottom: 7px;
+}
+
+.login-card input {
+  width: 100%;
+
+  padding: 14px;
+
+  margin-bottom: 19px;
+
+  border: 1px solid #dedede;
+
+  border-radius: 9px;
+
+  font-size: 14px;
+
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.login-card input:focus {
+  border-color: #5b4bdb;
+
+  box-shadow:
+    0 0 0 3px rgba(91, 75, 219, 0.1);
+}
+
+
+/* FORGOT PASSWORD */
+
+.forgot-password {
+  text-align: right;
+
+  margin: -5px 0 20px;
+}
+
+.forgot-password a {
+  color: #5b4bdb;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+
+/* BUTTON */
+
+.login-card button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background: #5b4bdb;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.login-card button:hover {
+  background: #4939c5;
+
+  transform: translateY(-1px);
+}
+
+
+/* MESSAGE */
+
+.login-message {
+  text-align: center;
+
+  color: #5b4bdb;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  margin-top: 17px;
+}
+
+
+/* ACCOUNT LINK */
+
+.account-text {
+  text-align: center;
+
+  color: #777;
+
+  font-size: 14px;
+
+  margin-top: 25px;
+}
+
+.account-text a {
+  color: #5b4bdb;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  margin-left: 5px;
+}
+
+.account-text a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================
+   RIGHT INFORMATION
+   ========================= */
+
+.login-info {
+  width: 48%;
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 60px;
+
+  background: linear-gradient(
+    145deg,
+    #5544d9,
+    #7969eb
+  );
+
+  color: white;
+}
+
+.login-info-content {
+  max-width: 470px;
+}
+
+.login-info-content h1 {
+  font-size: 58px;
+
+  margin: 0 0 18px;
+
+  font-weight: 700;
+
+  letter-spacing: -2px;
+}
+
+.login-info-content h1 span {
+  color: #ffd166;
+}
+
+.login-info-content h2 {
+  font-size: 28px;
+
+  margin: 0 0 18px;
+}
+
+.login-info-content > p {
+  font-size: 17px;
+
+  line-height: 1.7;
+
+  margin-bottom: 35px;
+
+  opacity: 0.92;
+}
+
+
+/* FEATURES */
+
+.features {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.feature {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+}
+
+.feature span {
+  width: 27px;
+  height: 27px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  font-weight: bold;
+}
+
+.feature p {
+  margin: 0;
+
+  font-size: 15px;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+   
+@media (max-width: 800px) {
+
+  .login-page {
+    flex-direction: column-reverse;
+  }
+
+  .login-form-side {
+    width: 100%;
+
+    padding: 30px 20px;
+  }
+
+  .login-info {
+    width: 100%;
+
+    min-height: 350px;
+
+    padding: 40px;
+  }
+
+  .login-info-content h1 {
+    font-size: 45px;
+  }
+
+  .login-info-content h2 {
+    font-size: 23px;
+  }
+}
+
+
+/* Input field and password eye icon - fixed */
+.auth-input-wrap {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  margin-bottom: 14px !important;
+}
+
+.auth-input-wrap .auth-field-icon {
+  position: absolute !important;
+  left: 13px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 19px !important;
+  height: 19px !important;
+  stroke: #8b83a7 !important;
+  fill: none !important;
+  pointer-events: none !important;
+  z-index: 2 !important;
+}
+
+.auth-input-wrap input {
+  width: 100% !important;
+  min-width: 0 !important;
+  height: 48px !important;
+  box-sizing: border-box !important;
+  padding: 12px 48px 12px 42px !important;
+  margin: 0 !important;
+}
+
+.auth-input-wrap .password-toggle {
+  position: absolute !important;
+  right: 8px !important;
+  top: 50% !important;
+  bottom: auto !important;
+  left: auto !important;
+  transform: translateY(-50%) !important;
+
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  background: transparent !important;
+  border: none !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+  color: #777 !important;
+
+  cursor: pointer !important;
+  z-index: 5 !important;
+  flex-shrink: 0 !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+}
+
+.auth-input-wrap .password-toggle svg {
+  display: block !important;
+  width: 20px !important;
+  height: 20px !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+  pointer-events: none !important;
+}
+
+.auth-input-wrap .password-toggle svg path,
+.auth-input-wrap .password-toggle svg circle,
+.auth-input-wrap .password-toggle svg line {
+  fill: none !important;
+}
+
+.auth-input-wrap .password-toggle:hover,
+.auth-input-wrap .password-toggle:focus,
+.auth-input-wrap .password-toggle:active {
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  transform: translateY(-50%) !important;
+}
+

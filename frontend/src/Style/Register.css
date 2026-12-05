@@ -1,0 +1,298 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f6fb;
+}
+
+
+/* =========================
+   LEFT INFORMATION SECTION
+   ========================= */
+
+.register-info {
+  width: 48%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 60px;
+
+  background: linear-gradient(
+    145deg,
+    #5544d9,
+    #7969eb
+  );
+
+  color: white;
+}
+
+.info-content {
+  max-width: 470px;
+}
+
+.info-content h1 {
+  font-size: 58px;
+  margin: 0 0 18px;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+.info-content h1 span {
+  color: #ffd166;
+}
+
+.info-content h2 {
+  font-size: 28px;
+  margin: 0 0 18px;
+  font-weight: 600;
+}
+
+.info-content > p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+  opacity: 0.92;
+}
+
+
+/* FEATURES */
+
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.feature span {
+  width: 27px;
+  height: 27px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  font-weight: bold;
+}
+
+.feature p {
+  margin: 0;
+  font-size: 15px;
+}
+
+
+/* =========================
+   RIGHT FORM SECTION
+   ========================= */
+
+.register-form-side {
+  width: 52%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 460px;
+
+  background: white;
+
+  padding: 42px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.register-card h2 {
+  margin: 0;
+
+  text-align: center;
+
+  color: #252525;
+
+  font-size: 30px;
+}
+
+.register-subtitle {
+  text-align: center;
+
+  color: #777;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+
+  margin: 10px 0 28px;
+}
+
+
+/* FORM */
+
+.register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-card label {
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: #333;
+
+  margin-bottom: 7px;
+}
+
+.register-card input {
+  width: 100%;
+
+  padding: 13px 14px;
+
+  margin-bottom: 17px;
+
+  border: 1px solid #dedede;
+
+  border-radius: 9px;
+
+  font-size: 14px;
+
+  outline: none;
+
+  transition: 0.2s;
+
+  font-family: inherit;
+}
+
+.register-card input:focus {
+  border-color: #5b4bdb;
+
+  box-shadow:
+    0 0 0 3px rgba(91, 75, 219, 0.1);
+}
+
+
+/* BUTTON */
+
+.register-card button {
+  width: 100%;
+
+  padding: 14px;
+
+  margin-top: 5px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background: #5b4bdb;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.register-card button:hover {
+  background: #4939c5;
+
+  transform: translateY(-1px);
+}
+
+
+/* MESSAGE */
+
+.register-message {
+  text-align: center;
+
+  color: #5b4bdb;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  margin: 16px 0 0;
+}
+
+
+/* LOGIN LINK */
+
+.account-text {
+  text-align: center;
+
+  color: #777;
+
+  font-size: 14px;
+
+  margin-top: 23px;
+}
+
+.account-text a {
+  color: #5b4bdb;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  margin-left: 5px;
+}
+
+.account-text a:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 800px) {
+
+  .register-page {
+    flex-direction: column;
+  }
+
+  .register-info {
+    width: 100%;
+    min-height: 350px;
+
+    padding: 40px;
+  }
+
+  .register-form-side {
+    width: 100%;
+
+    padding: 30px 20px;
+  }
+
+  .info-content h1 {
+    font-size: 45px;
+  }
+
+  .info-content h2 {
+    font-size: 23px;
+  }
+}

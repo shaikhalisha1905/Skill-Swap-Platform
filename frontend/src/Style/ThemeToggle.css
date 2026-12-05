@@ -1,0 +1,62 @@
+
+.theme-switch {
+  position: relative;
+  width: 64px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid #d8d5e8;
+  border-radius: 30px;
+  background: #e8e5ff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  transition: background 0.3s ease;
+}
+
+.theme-switch-icon {
+  position: absolute;
+  width: 28px;
+  text-align: center;
+  font-size: 19px;
+  line-height: 1;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.theme-switch-icon.sun {    
+  left: 3px;
+  color: #d18b00;
+}
+
+.theme-switch-icon.moon {
+  right: 3px;
+  color: #3126a5;
+}
+
+.theme-switch-knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  z-index: 2;
+}
+
+.theme-switch.is-dark {
+  background: #34304f;
+  border-color: #514775;
+}
+
+.theme-switch.is-dark .theme-switch-knob {
+  transform: translateX(30px);
+}
+
+.theme-switch:focus-visible {
+  outline: 2px solid #7969eb;
+  outline-offset: 3px;
+}

@@ -1,0 +1,160 @@
+
+.exchange-details-content {
+  width: min(900px, 92%);
+  margin: 35px auto;
+  padding-bottom: 40px;
+}
+
+.exchange-details-content h1 {
+  margin: 20px 0 8px;
+  color: var(--text-h, #222);
+  font-size: 42px;
+}
+
+.exchange-subtitle,
+.exchange-message {
+  font-size: 17px;
+  padding-top: 8px;
+  color: var(--text, #666);
+}
+
+.back-link {
+  color: var(--text-h, #333);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.exchange-info-card {
+  margin-top: 22px;
+  padding: 24px;
+  border-radius: 14px;
+  background: var(--card-bg, #fff);
+  color: var(--text, #333);
+  border: 1px solid var(--border, #ddd);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+.exchange-info-card h2 {
+  margin-top: 0;
+  color: var(--text-h, #222);
+}
+
+.exchange-info-card p {
+  line-height: 1.7;
+}
+
+.exchange-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exchange-form label {
+  display: block;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.exchange-form input,
+.exchange-form textarea,
+.exchange-form select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid var(--border, #ccc);
+  border-radius: 8px;
+  background: var(--input-bg, #fff);
+  color: var(--text, #222);
+  font: inherit;
+}
+
+.exchange-form textarea {
+  resize: vertical;
+}
+
+.exchange-form input:focus,
+.exchange-form select:focus,
+.exchange-form textarea:focus {
+  outline: 2px solid #6d5ce8;
+  outline-offset: 1px;
+}
+
+.exchange-form input:disabled,
+.exchange-form select:disabled,
+.exchange-form textarea:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.meeting-extra-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.meeting-help-text {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text, #666);
+}
+
+.exchange-primary-btn {
+  margin-top: 12px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #6d5ce8;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.exchange-primary-btn:hover:not(:disabled) {
+  background: #5847d6;
+}
+
+.exchange-primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.exchange-status {
+  font-weight: 600;
+}
+
+.exchange-status.in-progress {
+  color: #b7791f;
+}
+
+.exchange-status.completed,
+.exchange-success {
+  color: #16804a;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .exchange-details-content {
+    width: 92%;
+    margin-top: 20px;
+  }
+
+  .exchange-details-content h1 {
+    font-size: 32px;
+  }
+
+  .exchange-subtitle {
+    font-size: 15px;
+  }
+
+  .exchange-info-card {
+    padding: 16px;
+  }
+}

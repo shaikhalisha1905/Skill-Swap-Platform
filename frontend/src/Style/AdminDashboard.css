@@ -1,0 +1,591 @@
+.admin-dashboard-page {
+  min-height: 100vh;
+  background: #f6f7fb;
+  color: #25243a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+
+.admin-dashboard-nav {
+  min-height: 72px;
+  padding: 14px 5%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 12px rgba(20, 20, 50, 0.06);
+}
+.admin-brand{
+    text-decoration: none;
+}
+
+.admin-brand h2{
+  font-weight: 600;
+  color: #5544d9;
+  margin: 0;
+}
+
+.admin-brand span {
+  color: #f2b928;
+}
+
+.admin-dashboard-nav-links {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.admin-dashboard-nav-links a {
+  color: #626176;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.admin-dashboard-nav-links a:hover,
+.admin-dashboard-nav-links a.active {
+  color: #5544d9;
+}
+
+.admin-dashboard-badge {
+  padding: 8px 14px;
+  color: #5544d9;
+  background: #eeeaff;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* MAIN CONTENT */
+
+.admin-dashboard-content {
+  width: 92%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 38px 0;
+}
+
+.admin-dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.admin-eyebrow {
+  margin: 0 0 8px;
+  color: #6554d9;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.admin-dashboard-heading h1 {
+  margin: 0 0 10px;
+  color: #27263d;
+  font-size: 34px;
+}
+
+.admin-dashboard-heading p:not(.admin-eyebrow) {
+  color: #5d5c6c;
+  margin: 0;
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+.approval-shortcut {
+  display: inline-block;
+  background: #5544d9;
+  color: white;
+  text-decoration: none;
+  padding: 13px 18px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.approval-shortcut:hover {
+  background: #4132b5;
+  transform: translateY(-1px);
+}
+
+/* STAT CARDS */
+
+.admin-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.admin-stat-card {
+  position: relative;
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  min-width: 0;
+  box-shadow: 0 6px 24px rgba(32, 31, 70, 0.05);
+  border: 1px solid #efedf8;
+}
+
+.admin-stat-icon {
+  display: inline-flex;
+  width: 43px;
+  height: 43px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.purple-stat .admin-stat-icon {
+  background: #eeeaff;
+}
+
+.blue-stat .admin-stat-icon {
+  background: #e7f0ff;
+}
+
+.yellow-stat .admin-stat-icon {
+  background: #fff5d9;
+}
+
+.green-stat .admin-stat-icon {
+  background: #e2f7eb;
+}
+
+.admin-stat-card p {
+  margin: 0 0 8px;
+  color: #77768b;
+  font-size: 16px;
+}
+
+.admin-stat-card h2 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  color: #282740;
+  overflow-wrap: anywhere;
+}
+
+.admin-stat-card > span:last-child {
+  color: #787689;
+  font-size: 13px;
+}
+
+.admin-mini-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.admin-mini-stat {
+  background: #fff;
+  border: 1px solid #efedf8;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 4px 18px rgba(32, 31, 70, 0.03);
+}
+
+.admin-mini-stat span {
+  color: #77768b;
+  font-size: 15px;
+}
+
+.admin-mini-stat strong {
+  color: #5544d9;
+  font-size: 25px;
+}
+
+/* GRAPHS */
+
+.admin-graphs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.admin-chart-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid #efedf8;
+  box-shadow: 0 6px 24px rgba(32, 31, 70, 0.04);
+  min-width: 0;
+}
+
+.admin-chart-heading {
+  margin-bottom: 15px;
+}
+
+.admin-chart-heading h2 {
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.admin-chart-heading p {
+  margin: 0;
+  color: #9290a3;
+  font-size: 15px;
+}
+
+.admin-chart {
+  height: 300px;
+  width: 100%;
+}
+
+/* TABLE SECTIONS */
+
+.admin-table-card {
+  background: #fff;
+  margin-top: 26px;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid #efedf8;
+  box-shadow: 0 6px 24px rgba(32, 31, 70, 0.04);
+}
+
+.admin-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.admin-section-heading h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.admin-section-heading p {
+  color: #9290a3;
+  font-size: 15px;
+  margin: 0;
+}
+
+.admin-section-heading a {
+  color: #5544d9;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.admin-count-label {
+  color: #5544d9;
+  background: #eeeaff;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-data-table th {
+  background: #f8f7fc;
+  color: #77768b;
+  padding: 14px;
+  font-size: 17px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.admin-data-table td {
+  padding: 15px 14px;
+  border-bottom: 1px solid #f0eff6;
+  font-size: 16px;
+  color: #44435a;
+  vertical-align: top;
+}
+
+.admin-data-table tbody tr:hover {
+  background: #fbfaff;
+}
+
+.admin-data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-student-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 150px;
+}
+
+.admin-skill-tag {
+  display: inline-block;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.admin-skill-tag.approved {
+  background: #e4f7eb;
+  color: #21814b;
+}
+
+.admin-skill-tag.pending {
+  background: #fff4d8;
+  color: #956b08;
+}
+
+.admin-skill-tag.rejected {
+  background: #fde8e8;
+  color: #b52d2d;
+}
+
+.admin-status-tag {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.admin-status-tag.approved,
+.admin-status-tag.accepted {
+  background: #e4f7eb;
+  color: #21814b;
+}
+
+.admin-status-tag.pending {
+  background: #fff4d8;
+  color: #956b08;
+}
+
+.admin-status-tag.rejected {
+  background: #fde8e8;
+  color: #b52d2d;
+}
+
+.admin-muted {
+  color: #9694a6;
+}
+
+.admin-empty-message {
+  text-align: center;
+  padding: 28px 10px;
+  color: #9290a3;
+  font-size: 14px;
+}
+
+.admin-dashboard-footer {
+  text-align: center;
+  color: #9290a3;
+  font-size: 12px;
+  padding: 30px 0 5px;
+}
+
+/* LOADING AND ERRORS */
+
+.dashboard-loading {
+  text-align: center;
+  padding: 100px 20px;
+  color: #6554d9;
+  font-weight: 700;
+}
+
+.dashboard-error-card {
+  background: white;
+  max-width: 500px;
+  width: 85%;
+  margin: 100px auto;
+  padding: 35px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(30, 30, 60, 0.08);
+}
+
+.dashboard-error-card h2 {
+  color: #d93025;
+}
+
+.dashboard-error-card p {
+  color: #777;
+  line-height: 1.6;
+}
+
+.dashboard-error-card a {
+  color: #5544d9;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .admin-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-mini-stat-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .admin-dashboard-nav {
+    justify-content: center;
+  }
+
+  .admin-dashboard-nav-links {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .admin-dashboard-badge {
+    display: none;
+  }
+
+  .admin-dashboard-heading h1 {
+    font-size: 28px;
+  }
+
+  .admin-graphs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-chart-card,
+  .admin-table-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-dashboard-content {
+    width: 94%;
+    padding-top: 25px;
+  }
+
+  .admin-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-mini-stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-stat-card {
+    padding: 20px;
+  }
+
+  .admin-dashboard-heading {
+    align-items: flex-start;
+  }
+
+  .approval-shortcut {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .admin-dashboard-nav-links {
+    gap: 12px;
+  }
+
+  .admin-dashboard-nav-links a {
+    font-size: 12px;
+  }
+
+  .admin-chart {
+    height: 270px;
+  }
+
+  .admin-table-card {
+    padding: 14px;
+  }
+}
+
+
+/* SKILL MANAGEMENT TABLE */
+
+.admin-table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-table-wrapper .admin-data-table {
+  min-width: 850px;
+}
+
+.admin-data-table td {
+  white-space: nowrap;
+}
+
+
+/* TABLE FONT SIZE FIX */
+
+.admin-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* Table headings */
+.admin-data-table th {
+  font-size: 15px !important;
+  font-weight: 600;
+  padding: 16px;
+}
+
+/* All table content */
+.admin-data-table td {
+  font-size: 15px !important;
+  padding: 14px 13px;
+  color: #44435a;
+  vertical-align: middle;
+}
+
+/* First column - Request Type, Student Name, Skill Name */
+.admin-data-table td:first-child {
+  font-size: 15px !important;
+  font-weight: 600;
+}
+
+/* Student skill tags */
+.admin-skill-tag {
+  font-size: 14px;
+  padding: 6px 10px;
+}
+
+/* Status labels */
+.admin-status-tag {
+  font-size: 13px;
+  padding: 7px 11px;
+}
+
+/* Table horizontal scrolling */
+.admin-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-table-wrapper .admin-data-table {
+  min-width: 750px;
+}
+

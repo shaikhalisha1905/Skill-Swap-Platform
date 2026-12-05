@@ -1,0 +1,379 @@
+:root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+} */
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --text: #d1d5db;
+  --text-h: #f3f4f6;
+  --bg: #151720;
+  --border: #343746;
+  --code-bg: #252836;
+  --accent: #c084fc;
+  --accent-bg: rgba(192, 132, 252, 0.15);
+  --accent-border: rgba(192, 132, 252, 0.5);
+  --social-bg: #252836;
+  --shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+} 
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+/* ===============================
+   GLOBAL DARK MODE - SKILLSWAP
+   Add this at the END of index.css
+   =============================== */
+
+:root[data-theme="dark"] body {
+  background: #151720;
+  color: #e5e7eb;
+}
+
+:root[data-theme="dark"] .about-page,
+:root[data-theme="dark"] .contact-page,
+:root[data-theme="dark"] .add-skill-page,
+:root[data-theme="dark"] .admin-page,
+:root[data-theme="dark"] .admin-dashboard-page,
+:root[data-theme="dark"] .dashboard-page,
+:root[data-theme="dark"] .my-skills-page,
+:root[data-theme="dark"] .profile-page,
+:root[data-theme="dark"] .login-page,
+:root[data-theme="dark"] .register-page,
+:root[data-theme="dark"] .forgot-page {
+  background: #151720;
+  color: #e5e7eb;
+}
+
+/* Navbars */
+:root[data-theme="dark"] .about-nav,
+:root[data-theme="dark"] .contact-nav,
+:root[data-theme="dark"] .simple-nav,
+:root[data-theme="dark"] .admin-nav,
+:root[data-theme="dark"] .admin-dashboard-nav,
+:root[data-theme="dark"] .navbar,
+:root[data-theme="dark"] .my-skills-nav,
+:root[data-theme="dark"] .profile-nav {
+  background: #202330;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Main cards and content panels */
+:root[data-theme="dark"] .about-card,
+:root[data-theme="dark"] .about-box,
+:root[data-theme="dark"] .contact-item,
+:root[data-theme="dark"] .contact-card,
+:root[data-theme="dark"] .skill-form-card,
+:root[data-theme="dark"] .no-skills,
+:root[data-theme="dark"] .admin-skill-card,
+:root[data-theme="dark"] .admin-stat-card,
+:root[data-theme="dark"] .admin-mini-stat,
+:root[data-theme="dark"] .admin-chart-card,
+:root[data-theme="dark"] .admin-table-card,
+:root[data-theme="dark"] .dashboard-card,
+:root[data-theme="dark"] .request-card,
+:root[data-theme="dark"] .request-message,
+:root[data-theme="dark"] .dashboard-student-card,
+:root[data-theme="dark"] .exchange-modal,
+:root[data-theme="dark"] .skill-card,
+:root[data-theme="dark"] .empty-skills,
+:root[data-theme="dark"] .status-message,
+:root[data-theme="dark"] .profile-header,
+:root[data-theme="dark"] .profile-card,
+:root[data-theme="dark"] .profile-error,
+:root[data-theme="dark"] .forgot-card,
+:root[data-theme="dark"] .login-card,
+:root[data-theme="dark"] .register-card {
+  background: #202330;
+  color: #e5e7eb;
+  border-color: #343746;
+}
+
+/* Headings */
+:root[data-theme="dark"] .about-hero h1,
+:root[data-theme="dark"] .about-card h2,
+:root[data-theme="dark"] .about-how h2,
+:root[data-theme="dark"] .about-section-title,
+:root[data-theme="dark"] .about-box h3,
+:root[data-theme="dark"] .about-bottom h2,
+:root[data-theme="dark"] .contact-hero h1,
+:root[data-theme="dark"] .contact-info h2,
+:root[data-theme="dark"] .contact-card h2,
+:root[data-theme="dark"] .skill-form-card h1,
+:root[data-theme="dark"] .admin-container h1,
+:root[data-theme="dark"] .admin-dashboard-heading h1,
+:root[data-theme="dark"] .admin-stat-card h2,
+:root[data-theme="dark"] .section-title,
+:root[data-theme="dark"] .request-info h3,
+:root[data-theme="dark"] .dashboard-student-card h3,
+:root[data-theme="dark"] .exchange-modal h2,
+:root[data-theme="dark"] .my-skills-header h1,
+:root[data-theme="dark"] .skill-card h2,
+:root[data-theme="dark"] .empty-skills h2,
+:root[data-theme="dark"] .profile-header h1,
+:root[data-theme="dark"] .profile-card h2,
+:root[data-theme="dark"] .profile-error h2,
+:root[data-theme="dark"] .login-card h2,
+:root[data-theme="dark"] .register-card h2,
+:root[data-theme="dark"] .forgot-card h1 {
+  color: #f3f4f6;
+}
+
+/* Paragraphs and secondary text */
+:root[data-theme="dark"] .about-hero > p,
+:root[data-theme="dark"] .about-card p,
+:root[data-theme="dark"] .about-box p,
+:root[data-theme="dark"] .about-steps p,
+:root[data-theme="dark"] .about-bottom p,
+:root[data-theme="dark"] .contact-hero p,
+:root[data-theme="dark"] .contact-info > p,
+:root[data-theme="dark"] .contact-item span,
+:root[data-theme="dark"] .contact-note p,
+:root[data-theme="dark"] .contact-form-subtitle,
+:root[data-theme="dark"] .admin-subtitle,
+:root[data-theme="dark"] .admin-loading,
+:root[data-theme="dark"] .admin-stat-card p,
+:root[data-theme="dark"] .admin-stat-card > span:last-child,
+:root[data-theme="dark"] .admin-mini-stat span,
+:root[data-theme="dark"] .admin-chart-heading p,
+:root[data-theme="dark"] .admin-section-heading p,
+:root[data-theme="dark"] .admin-empty-message,
+:root[data-theme="dark"] .admin-dashboard-footer,
+:root[data-theme="dark"] .request-info p,
+:root[data-theme="dark"] .students-subtitle,
+:root[data-theme="dark"] .student-description,
+:root[data-theme="dark"] .student-preference p,
+:root[data-theme="dark"] .my-skills-header p,
+:root[data-theme="dark"] .skill-description,
+:root[data-theme="dark"] .empty-skills p,
+:root[data-theme="dark"] .profile-header p,
+:root[data-theme="dark"] .info-row span,
+:root[data-theme="dark"] .stat-box p,
+:root[data-theme="dark"] .profile-card-heading p,
+:root[data-theme="dark"] .profile-skill-item span,
+:root[data-theme="dark"] .preference-description,
+:root[data-theme="dark"] .login-subtitle,
+:root[data-theme="dark"] .account-text,
+:root[data-theme="dark"] .register-subtitle,
+:root[data-theme="dark"] .forgot-card p {
+  color: #b5bac7;
+}
+
+/* Form fields */
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] textarea,
+:root[data-theme="dark"] select {
+  background-color: #252938;
+  color: #f3f4f6;
+  border-color: #44495a;
+}
+
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder {
+  color: #9ca3af;
+}
+
+:root[data-theme="dark"] .skill-form-card label,
+:root[data-theme="dark"] .contact-card label,
+:root[data-theme="dark"] .login-card label,
+:root[data-theme="dark"] .register-card label,
+:root[data-theme="dark"] .info-row strong,
+:root[data-theme="dark"] .profile-skill-item strong,
+:root[data-theme="dark"] .student-preference strong,
+:root[data-theme="dark"] .skill-section h4 {
+  color: #e5e7eb;
+}
+
+/* Nested panels */
+:root[data-theme="dark"] .student-info,
+:root[data-theme="dark"] .document-section,
+:root[data-theme="dark"] .student-preference,
+:root[data-theme="dark"] .additional-info-display,
+:root[data-theme="dark"] .document-display,
+:root[data-theme="dark"] .stat-box,
+:root[data-theme="dark"] .profile-skill-item,
+:root[data-theme="dark"] .admin-data-table th,
+:root[data-theme="dark"] .admin-data-table tbody tr:hover {
+  background: #252938;
+  color: #e5e7eb;
+}
+
+:root[data-theme="dark"] .admin-data-table td {
+  color: #d1d5db;
+  border-color: #343746;
+}
+
+:root[data-theme="dark"] .info-row,
+:root[data-theme="dark"] .skill-date {
+  border-color: #343746;
+}
+
+/* Light-purple sections in dark mode */
+:root[data-theme="dark"] .about-hero,
+:root[data-theme="dark"] .contact-hero {
+  background: linear-gradient(135deg, #24243a, #202330);
+}
+
+:root[data-theme="dark"] .about-bottom,
+:root[data-theme="dark"] .contact-note {
+  background: #2b2945;
+}
+
+:root[data-theme="dark"] .about-bottom p,
+:root[data-theme="dark"] .contact-note p,
+:root[data-theme="dark"] .contact-note strong {
+  color: #d1d5f5;
+}
+
+/* Keep the login/register purple welcome panels unchanged */
+:root[data-theme="dark"] .login-info,
+:root[data-theme="dark"] .register-info,
+:root[data-theme="dark"] .welcome {
+  color: white;
+}
+
+/* Table borders and profile separators */
+:root[data-theme="dark"] .admin-stat-card,
+:root[data-theme="dark"] .admin-mini-stat,
+:root[data-theme="dark"] .admin-chart-card,
+:root[data-theme="dark"] .admin-table-card {
+  border-color: #343746;
+}
+
+
+/* GLOBAL NAVBAR LINK COLORS - DARK MODE */
+
+:root[data-theme="dark"] .about-nav a,
+:root[data-theme="dark"] .contact-nav a,
+:root[data-theme="dark"] .simple-nav a,
+:root[data-theme="dark"] .admin-nav a,
+:root[data-theme="dark"] .admin-dashboard-nav a,
+:root[data-theme="dark"] .navbar a,
+:root[data-theme="dark"] .my-skills-nav a,
+:root[data-theme="dark"] .profile-nav a {
+  color: #ffffff;
+}
+
+/* Navbar links hover */
+:root[data-theme="dark"] .about-nav a:hover,
+:root[data-theme="dark"] .contact-nav a:hover,
+:root[data-theme="dark"] .simple-nav a:hover,
+:root[data-theme="dark"] .admin-nav a:hover,
+:root[data-theme="dark"] .admin-dashboard-nav a:hover,
+:root[data-theme="dark"] .navbar a:hover,
+:root[data-theme="dark"] .my-skills-nav a:hover,
+:root[data-theme="dark"] .profile-nav a:hover {
+  color: #c4b5fd;
+}
+
+:root[data-theme="dark"] .admin-skill-list{
+  color: #c4b5fd;
+}
