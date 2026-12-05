@@ -14,9 +14,9 @@ node_modules/
 dist/
 build/
 
-# Private uploaded documents
-backend/uploads/
-uploads/
+# Ignore uploaded user documents but keep folder placeholder
+backend/uploads/*
+!backend/uploads/.gitkeep
 
 # Logs
 *.log
